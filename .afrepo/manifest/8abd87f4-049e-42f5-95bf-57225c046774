@@ -1,0 +1,14 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"8abd87f4-049e-42f5-95bf-57225c046774",
+"Name":"PackedFiles_Adventure_Assets_UI_Animation_2_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/UI/Animation 2/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"c710426f-7e5b-4030-8ef8-30b608772b6e","FileName":"1772042489118.animation","FileSize":111878,"Type":5,"DateTime":"2026-02-25T18:50:43.6900869Z"}
+]}
+}

@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.ReferenceTagData, Assembly-CSharp",
+"ID":"ReferTag-9f36fefc-f98f-4ad4-8214-51c14d4e7c3f",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(R)Test","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjReferenceTagTypeComponentData":{"Type":7,"TagReferenceType":6,"isActive":false}},
+"ToolName":"(R)Test",
+"dataVersion":16
+}

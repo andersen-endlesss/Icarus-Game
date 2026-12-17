@@ -1,0 +1,16 @@
+{
+"$type":"EndlessAdv.AuthDatas.ArrayTagData, Assembly-CSharp",
+"ElementData":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.TagData, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-92cc3078-9709-44db-aa8d-b8567a12b62e","componentDatas":{"EAOBJNameComponentData":{"objName":"PressKey","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"PressKey","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-888e307b-093c-4c5f-83ca-894e5a4c152e","componentDatas":{"EAOBJNameComponentData":{"objName":"Space1","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Space1","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-f99e0282-8501-45a9-9d8e-fba5c0db0b76","componentDatas":{"EAOBJNameComponentData":{"objName":"Space2","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Space2","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-4cba4da6-038f-4395-90ff-214de6f43914","componentDatas":{"EAOBJNameComponentData":{"objName":"Space3","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Space3","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-53b5c6e3-01f6-45e0-a1e3-b5961ca2d9ee","componentDatas":{"EAOBJNameComponentData":{"objName":"Space4","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Space4","dataVersion":2}
+]},
+"HasFixedSize":false,
+"FixedSize":1,
+"ID":"ArrayTag-19d8fbf0-0891-4fc7-94fd-800c48b161e9",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(L) DoorPuzzle","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false}},
+"ToolName":"(L) DoorPuzzle",
+"dataVersion":16
+}

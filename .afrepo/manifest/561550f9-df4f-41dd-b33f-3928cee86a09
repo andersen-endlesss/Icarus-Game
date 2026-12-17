@@ -1,0 +1,14 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"561550f9-df4f-41dd-b33f-3928cee86a09",
+"Name":"PackedFiles_Adventure_Assets_UI_New_Animation_Green_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/UI/New Animation Green/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"b79b241c-86b0-4d35-8c3f-bc6d1f0811f9","FileName":"1772055194898.animation","FileSize":111887,"Type":5,"DateTime":"2026-02-25T22:25:44.1139019Z"}
+]}
+}

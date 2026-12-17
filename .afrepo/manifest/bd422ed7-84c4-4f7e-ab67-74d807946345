@@ -1,0 +1,14 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"bd422ed7-84c4-4f7e-ab67-74d807946345",
+"Name":"PackedFiles_Adventure_Assets_NewGreen_50_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/NewGreen 50/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"21e1027c-576c-4752-bb87-3df3048ecbb6","FileName":"1773253159907.animation","FileSize":20384,"Type":5,"DateTime":"2026-03-11T18:20:03.5834897Z"}
+]}
+}

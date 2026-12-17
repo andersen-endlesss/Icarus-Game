@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.ReferenceTagData, Assembly-CSharp",
+"ID":"ReferTag-920a4bea-fd7a-454b-99bb-e7749cfa446f",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(R)(2D)BaterryPositionReference","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjReferenceTagTypeComponentData":{"Type":7,"TagReferenceType":6,"isActive":false}},
+"ToolName":"(R)(2D)BaterryPositionReference",
+"dataVersion":16
+}

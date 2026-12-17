@@ -1,0 +1,19 @@
+{
+"Format":"AFLocation",
+"Version":1,
+"ID":"Location-aa0b8ddf-3ca0-4319-8e65-9bc57f669b77",
+"ToolName":"test",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"test","isActive":false,"ActiveState":false},"EAOBJDescriptionComponentData":{"description":"","isActive":false,"ActiveState":false},"EAOBJInitialTagsComponentData":{"initialTagsDatas":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.StartingTagData, Assembly-CSharp]], mscorlib","$values":[]},"isActive":false}},
+"Thumbnail":"d4ee85ec-8ff0-4784-9393-d162d454b34c",
+"Tiles":{"----Tile-729648cf-b815-4c74-8f87-264c44e18e86":[{"Cell":[-1,3,0]},{"Cell":[-1,2,0]},{"Cell":[-1,1,0]},{"Cell":[-1,0,0]},{"Cell":[-1,-1,0]},{"Cell":[-1,-2,0]},{"Cell":[0,-2,0]},{"Cell":[1,-2,0]},{"Cell":[2,-2,0]},{"Cell":[3,-2,0]},{"Cell":[3,-1,0]},{"Cell":[3,0,0]},{"Cell":[3,1,0]},{"Cell":[3,2,0]},{"Cell":[2,2,0]},{"Cell":[2,3,0]},{"Cell":[1,4,0]},{"Cell":[1,3,0]},{"Cell":[0,3,0]},{"Cell":[0,2,0]},{"Cell":[0,1,0]},{"Cell":[0,0,0]},{"Cell":[0,-1,0]},{"Cell":[1,-1,0]},{"Cell":[2,-1,0]},{"Cell":[2,0,0]},{"Cell":[1,0,0]},{"Cell":[1,1,0]},{"Cell":[1,2,0]},{"Cell":[2,1,0]},{"Cell":[3,3,0]},{"Cell":[3,4,0]},{"Cell":[2,4,0]},{"Cell":[0,4,0]},{"Cell":[-1,4,0]},{"Cell":[3,1,1]},{"Cell":[2,1,1]},{"Cell":[1,1,1]},{"Cell":[0,1,1]},{"Cell":[-1,1,1]},{"Cell":[-1,2,1]},{"Cell":[0,2,1]},{"Cell":[1,2,1]},{"Cell":[2,2,1]},{"Cell":[3,2,1]},{"Cell":[2,3,1]},{"Cell":[1,3,1]},{"Cell":[0,3,1]},{"Cell":[-1,3,1]},{"Cell":[3,3,1]},{"Cell":[3,4,1]},{"Cell":[2,4,1]},{"Cell":[1,4,1]},{"Cell":[0,4,1]},{"Cell":[-1,4,1]},{"Cell":[3,3,2]},{"Cell":[2,3,2]},{"Cell":[1,3,2]},{"Cell":[0,3,2]},{"Cell":[-1,3,2]},{"Cell":[-1,4,2]},{"Cell":[0,4,2]},{"Cell":[1,4,2]},{"Cell":[2,4,2]},{"Cell":[3,4,2]}]},
+"Props":[
+{"PropDefinitionID":"-IsoProp-e34ff667-e4fa-48b1-b406-b7818e42d22a","Cell":[-1,0,1],"FlipX":true,"ID":"-0ff29dc2-e303-4697-b8aa-828ba65d01a5"},
+{"PropDefinitionID":"-IsoProp-e34ff667-e4fa-48b1-b406-b7818e42d22a","Cell":[-1,2,2],"FlipX":true,"ID":"-82b2643e-8236-4d30-b2ba-bdd81ca2604f"},
+{"PropDefinitionID":"-IsoProp-212e5d13-9243-4b58-81bf-2a6b9823b735","Cell":[-1,-2,1],"ID":"-44e66c3c-902a-4003-9689-340300ae288b"}
+],
+"Lights":[],
+"BackgroundDecals":[],
+"OverlayDecals":[],
+"PaintOverDecals":[],
+"NamedZones":{}
+}

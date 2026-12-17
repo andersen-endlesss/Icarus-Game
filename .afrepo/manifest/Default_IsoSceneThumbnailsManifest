@@ -1,0 +1,18 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"Default_IsoSceneThumbnailsManifest",
+"Name":"PackedFiles_IsoSceneThumbnail.zip",
+"PlayfabID":null,
+"LocalPath":"IsoSceneThumbnail",
+"LastChangedTime":"2026-12-17T18:53:42.368699Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"74fc4bd2-7266-4f9f-a6fb-d2ab59e0df36","FileName":"Location-ad699d5c-ba25-41ba-9369-c6ade80a08f9.jpg","FileSize":31222,"Type":9,"DateTime":"2026-12-17T18:53:42.368699Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"ebab740b-7e31-469b-9714-e2364535760f","FileName":"Location-b079a2c0-2627-4f80-a0a5-363de0774364.jpg","FileSize":71429,"Type":9,"DateTime":"2026-03-12T15:29:12.4338597Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"2c462e5b-322d-47e5-b880-1b8cc6ab8c4d","FileName":"Location-b4e1d1b5-cd14-4c16-9b4e-8120dd156fb6.jpg","FileSize":63061,"Type":9,"DateTime":"2026-03-17T22:15:12.9956507Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"d4ee85ec-8ff0-4784-9393-d162d454b34c","FileName":"Location-aa0b8ddf-3ca0-4319-8e65-9bc57f669b77.jpg","FileSize":32957,"Type":9,"DateTime":"2025-08-25T16:42:02.4517849Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"f8764922-f063-4c76-b8c1-087957573cf3","FileName":"Location-aa77e437-be10-4178-93bf-17b9a7fcaf15.jpg","FileSize":56162,"Type":9,"DateTime":"2026-03-13T02:30:19.8802999Z"}
+]}
+}

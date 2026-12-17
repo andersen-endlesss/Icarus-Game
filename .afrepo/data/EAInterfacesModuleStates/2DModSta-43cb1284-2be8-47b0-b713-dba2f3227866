@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.EAInterfaceModuleStateData, Assembly-CSharp",
+"ID":"2DModSta-43cb1284-2be8-47b0-b713-dba2f3227866",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"HumanWithUniform","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},
+"ToolName":"HumanWithUniform",
+"dataVersion":16
+}

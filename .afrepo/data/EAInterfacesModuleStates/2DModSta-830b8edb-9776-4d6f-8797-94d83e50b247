@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.EAInterfaceModuleStateData, Assembly-CSharp",
+"ID":"2DModSta-830b8edb-9776-4d6f-8797-94d83e50b247",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Hover","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},
+"ToolName":"Hover",
+"dataVersion":16
+}

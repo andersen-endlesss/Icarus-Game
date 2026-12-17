@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-ab7db2ae-099f-465b-9b3a-f93b93f80258",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(V)HintTitlle","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":null,"isActive":false}},
+"ToolName":"(V)HintTitlle",
+"dataVersion":16
+}

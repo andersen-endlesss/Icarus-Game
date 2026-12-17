@@ -1,0 +1,14 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"4c89e10a-a8b2-4273-a8c6-df19e204bdaa",
+"Name":"PackedFiles_Adventure_Assets_UI_New_Animation_red_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/UI/New Animation red/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"e904dd73-7262-49dc-b23b-a2f3ff5d543c","FileName":"1772054308979.animation","FileSize":243108,"Type":5,"DateTime":"2026-02-25T22:25:36.8919648Z"}
+]}
+}

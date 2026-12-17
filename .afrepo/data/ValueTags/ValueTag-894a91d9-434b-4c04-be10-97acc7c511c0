@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
+"ID":"ValueTag-894a91d9-434b-4c04-be10-97acc7c511c0",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(V) UnreadMessages","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":null,"isActive":false}},
+"ToolName":"(V) UnreadMessages",
+"dataVersion":16
+}

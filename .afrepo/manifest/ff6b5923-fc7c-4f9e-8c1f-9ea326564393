@@ -1,0 +1,14 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"ff6b5923-fc7c-4f9e-8c1f-9ea326564393",
+"Name":"PackedFiles_Adventure_Assets_to_delete_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/to delete/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"2f924b0d-16ed-437b-aea8-df4b1a48188c","FileName":"1755701819227.animation","FileSize":53306840,"Type":5,"DateTime":"2025-08-20T14:57:23.6938479Z"}
+]}
+}

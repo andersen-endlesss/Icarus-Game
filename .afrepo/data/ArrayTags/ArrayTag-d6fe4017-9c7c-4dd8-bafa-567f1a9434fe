@@ -1,0 +1,16 @@
+{
+"$type":"EndlessAdv.AuthDatas.ArrayTagData, Assembly-CSharp",
+"ElementData":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.TagData, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-82f3862b-6d99-46cd-a634-21d89ba0ea2c","componentDatas":{"EAOBJNameComponentData":{"objName":"Item1","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Item1","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"e1c0300c-098d-4f29-9b1f-5cd412fe69b2","componentDatas":{"EAOBJNameComponentData":{"objName":"Item2","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Item2","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"5d44f08a-f346-4d7f-bdc6-3739aad64b2a","componentDatas":{"EAOBJNameComponentData":{"objName":"Item3","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Item3","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"9e82e5cb-3b56-440c-a81b-c4cb15265085","componentDatas":{"EAOBJNameComponentData":{"objName":"Item4","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Item4","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"6b0c36c2-8119-4b0a-ad31-55cfb7a47705","componentDatas":{"EAOBJNameComponentData":{"objName":"Item5","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Item5","dataVersion":2}
+]},
+"HasFixedSize":false,
+"FixedSize":1,
+"ID":"ArrayTag-d6fe4017-9c7c-4dd8-bafa-567f1a9434fe",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(L) ItemsPerTab","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false}},
+"ToolName":"(L) ItemsPerTab",
+"dataVersion":16
+}

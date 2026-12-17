@@ -1,0 +1,16 @@
+{
+"$type":"EndlessAdv.AuthDatas.ArrayTagData, Assembly-CSharp",
+"ElementData":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.TagData, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-0c75b044-e704-4d05-bcdc-b07447e6c7d2","componentDatas":{"EAOBJNameComponentData":{"objName":"Btn1","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Btn1","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"bbed467c-1153-42e9-9fb2-a0c55d24076f","componentDatas":{"EAOBJNameComponentData":{"objName":"Btn2","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Btn2","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-eaa1acbd-1581-48d1-b339-156b8b08dca2","componentDatas":{"EAOBJNameComponentData":{"objName":"Btn3","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Btn3","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"07dfcfbf-f4ec-4d48-ae39-8041c9de7988","componentDatas":{"EAOBJNameComponentData":{"objName":"Btn4","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Btn4","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"d76bf7e8-8462-48be-a78b-65e5a6aa23c4","componentDatas":{"EAOBJNameComponentData":{"objName":"Btn5","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"Btn5","dataVersion":2}
+]},
+"HasFixedSize":false,
+"FixedSize":1,
+"ID":"ArrayTag-9300d56f-477f-454e-8509-dddb52ff010c",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(L) IndextBtnItems","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false}},
+"ToolName":"(L) IndextBtnItems",
+"dataVersion":16
+}

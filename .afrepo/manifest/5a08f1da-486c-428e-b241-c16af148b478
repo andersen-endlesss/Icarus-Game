@@ -1,0 +1,14 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"5a08f1da-486c-428e-b241-c16af148b478",
+"Name":"PackedFiles_Adventure_Assets_wrong_pass_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/wrong pass/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"4518c76d-5bff-4ca3-9700-e34a2e048a2e","FileName":"1772822315848.animation","FileSize":3925002,"Type":5,"DateTime":"2026-03-06T18:38:37.149898Z"}
+]}
+}

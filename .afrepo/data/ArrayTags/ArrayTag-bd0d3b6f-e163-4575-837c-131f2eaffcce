@@ -1,0 +1,13 @@
+{
+"$type":"EndlessAdv.AuthDatas.ArrayTagData, Assembly-CSharp",
+"ElementData":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.TagData, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-2492cd74-47b3-41ad-93f3-236e779e68e4","componentDatas":{"EAOBJNameComponentData":{"objName":"ObjectiveTouched","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":1,"isActive":false}},"ToolName":"ObjectiveTouched","dataVersion":2},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"f9b74ead-8360-4691-bb5f-07c561cd63ac","componentDatas":{"EAOBJNameComponentData":{"objName":"CaptTerminal","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false}},"ToolName":"CaptTerminal","dataVersion":2}
+]},
+"HasFixedSize":false,
+"FixedSize":1,
+"ID":"ArrayTag-bd0d3b6f-e163-4575-837c-131f2eaffcce",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(L) ObjectedTouchedLivingQ","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false}},
+"ToolName":"(L) ObjectedTouchedLivingQ",
+"dataVersion":16
+}

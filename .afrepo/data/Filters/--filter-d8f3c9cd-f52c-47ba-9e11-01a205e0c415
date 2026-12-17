@@ -1,0 +1,8 @@
+{
+"$type":"EndlessAdv.AuthDatas.FilterData, Assembly-CSharp",
+"TextLogics":{"$type":"System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[EndlessAdv.AuthDatas.TextLogicData, Assembly-CSharp]], mscorlib"},
+"ID":"--filter-d8f3c9cd-f52c-47ba-9e11-01a205e0c415",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"peso","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAOBJDatalistLowerOrHigherNumberFilterComponentData":{"pickNumberLogic":{"$type":"EndlessAdv.PickTargetByLogicStatement, Assembly-CSharp","logicStatementDataVersion":0,"TargetRow":{"$type":"EndlessAdv.LogicRow, Assembly-CSharp","LogicItems":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.LogicItem, Assembly-CSharp]], mscorlib","$values":[{"$type":"EndlessAdv.TargetLogicItem, Assembly-CSharp","Target":2391},{"$type":"EndlessAdv.PropertyLogicItem, Assembly-CSharp","Property":118,"ID":null},{"$type":"EndlessAdv.PropertyLogicItem, Assembly-CSharp","Property":12,"ID":null}]}},"ParameterRows":{"$type":"EndlessAdv.LogicRow[], Assembly-CSharp","$values":[]},"isEnabled":true,"InfoString":"Target = Filter Target Being Inspected As Ability ","OnLabelChanged":null},"compareToHigher":true,"filterType":1,"isActive":false}},
+"ToolName":"peso",
+"dataVersion":16
+}

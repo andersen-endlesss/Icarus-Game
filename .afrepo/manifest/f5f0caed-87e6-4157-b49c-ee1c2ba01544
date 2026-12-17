@@ -1,0 +1,19 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"f5f0caed-87e6-4157-b49c-ee1c2ba01544",
+"Name":"PackedFiles_Adventure_Assets_Props_Furniture_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/Props/Furniture/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"b842ff95-2fcf-4a02-9a3e-20abcc5a06ee","FileName":"SM_Prop_Monitor_03.png","FileSize":150544,"Type":4,"DateTime":"2025-08-02T01:15:29.5151286Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"9f7b89c2-340c-493e-a5a5-1fefff91af2c","FileName":"SM_Prop_Stool_01.png","FileSize":149936,"Type":4,"DateTime":"2025-08-02T01:16:09.7633596Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"d6328e2d-120f-4bbe-b4fe-0ff01071dcfb","FileName":"SM_Prop_Stool_01_2.png","FileSize":147934,"Type":4,"DateTime":"2025-08-02T01:16:09.7669699Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"e26894de-b1c9-4d73-b04c-792f97ed7530","FileName":"SM_Prop_Stool_02.png","FileSize":162956,"Type":4,"DateTime":"2025-08-02T01:16:09.7705211Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"0d5d96a9-7572-42a7-ba21-3f899241e81d","FileName":"Corner_Dining_Table___Couch_(1).png","FileSize":112809,"Type":4,"DateTime":"2025-08-15T03:07:58.3887534Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"aafdf9fe-1103-451f-b1d7-7e37482070b0","FileName":"UI_Inventory_ItemKeypad.png","FileSize":184914,"Type":4,"DateTime":"2025-09-29T20:22:32.9896016Z"}
+]}
+}

@@ -1,0 +1,14 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"aa254308-2cac-424b-9326-99ec20b081fd",
+"Name":"PackedFiles_Adventure_Assets_UI_Anim2Green_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/UI/Anim2Green/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"5e78cf13-9e7c-4124-b6a5-6e367dd727c9","FileName":"1759964429522.animation","FileSize":111877,"Type":5,"DateTime":"2025-10-08T23:08:28.1186547Z"}
+]}
+}

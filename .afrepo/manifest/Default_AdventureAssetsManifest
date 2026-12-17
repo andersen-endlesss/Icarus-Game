@@ -1,0 +1,17 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"Default_AdventureAssetsManifest",
+"Name":"PackedFiles_Adventure_Assets_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"021afbab-7b53-420d-a88a-cd8bab4324df","FileName":"indicator_hover.png","FileSize":3397,"Type":4,"DateTime":"2026-03-05T07:59:36.268691Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"17078653-53bd-49b9-9cb7-df8acfd62697","FileName":"indicator_invalidTile.png","FileSize":3343,"Type":4,"DateTime":"2026-03-05T07:59:36.2709916Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"f64df898-7fa5-4dc5-8f6f-0000fc778f91","FileName":"indicator_selectedEmptyTile.png","FileSize":9789,"Type":4,"DateTime":"2026-03-05T07:59:36.2719938Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"6e6e298a-f3d4-40e8-84e9-075b2fd6198e","FileName":"access_denied_01.png","FileSize":731510,"Type":4,"DateTime":"2026-03-05T16:03:11.1803886Z"}
+]}
+}

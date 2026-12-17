@@ -1,0 +1,9 @@
+{
+"$type":"EndlessAdv.AuthDatas.LocationCategoryData, Assembly-CSharp",
+"ID":"LocCateg-f142eb7a-ef4c-4026-8237-062d7eb52967",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"2","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},
+"ToolName":"2",
+"dataVersion":16,
+"TilesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},
+"PropsIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]}
+}

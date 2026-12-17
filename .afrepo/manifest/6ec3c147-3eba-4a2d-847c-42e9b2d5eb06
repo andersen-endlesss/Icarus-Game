@@ -1,0 +1,18 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"6ec3c147-3eba-4a2d-847c-42e9b2d5eb06",
+"Name":"PackedFiles_Adventure_Assets_Characters_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/Characters/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"49df9d3a-6a67-48a2-8e4a-8abf8ea47827","FileName":"SK_Chr_CrewCaptain_Female_01.eafbx","FileSize":1261837,"Type":7,"DateTime":"2025-08-05T22:01:51.8158314Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"84b76d1a-42b4-4a92-ae7a-9cb1b6accfdb","FileName":"SM_Chr_Attach_Crew_Female_Hair.eafbx","FileSize":1367980,"Type":7,"DateTime":"2025-08-05T22:01:51.8196Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"36ddb00f-62d7-4bc1-b1b9-d3cf98c9bf3a","FileName":"SM_Chr_Attach_Doctor_Female.fbx","FileSize":1394156,"Type":7,"DateTime":"2025-08-05T22:01:51.8235913Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"30686fcf-ecd1-48e2-8b23-adf751a99949","FileName":"SM_Chr_Attach_Crew_Female_Hat.fbx","FileSize":520652,"Type":7,"DateTime":"2025-08-05T22:03:11.0643524Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"40a06cfd-bacc-4cf2-bf91-bd07313e65b4","FileName":"1759173641049.animation","FileSize":1325,"Type":5,"DateTime":"2025-09-29T19:20:51.5678384Z"}
+]}
+}

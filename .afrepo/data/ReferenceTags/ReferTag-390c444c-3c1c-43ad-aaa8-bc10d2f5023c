@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.ReferenceTagData, Assembly-CSharp",
+"ID":"ReferTag-390c444c-3c1c-43ad-aaa8-bc10d2f5023c",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(R)AlienTouched","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjReferenceTagTypeComponentData":{"Type":4,"TagReferenceType":6,"isActive":false}},
+"ToolName":"(R)AlienTouched",
+"dataVersion":16
+}

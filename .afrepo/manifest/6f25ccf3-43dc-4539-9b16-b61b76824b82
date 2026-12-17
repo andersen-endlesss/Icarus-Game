@@ -1,0 +1,16 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"6f25ccf3-43dc-4539-9b16-b61b76824b82",
+"Name":"PackedFiles_Adventure_Assets_animation_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/animation/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"605b91a8-a940-4530-a478-5b1cd41ee703","FileName":"1772814313163.animation","FileSize":6380941,"Type":5,"DateTime":"2026-03-06T16:25:15.6793821Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"7dec212c-e6bb-45d6-99db-2e8a2cb7d419","FileName":"1772815223029.animation","FileSize":111873,"Type":5,"DateTime":"2026-03-06T17:06:26.6044073Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"ec2682e9-ffcf-4303-8059-2233c973d681","FileName":"1772824564517.animation","FileSize":40448,"Type":5,"DateTime":"2026-03-06T19:41:34.2786186Z"}
+]}
+}

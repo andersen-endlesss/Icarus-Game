@@ -1,0 +1,12 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"3dd6003f-d673-436b-927f-752fad0205da",
+"Name":"PackedFiles_Adventure_Assets_UI_New_Folder_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/UI/New Folder/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[]}
+}

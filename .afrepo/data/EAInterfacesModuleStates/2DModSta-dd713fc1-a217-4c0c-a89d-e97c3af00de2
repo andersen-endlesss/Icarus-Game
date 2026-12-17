@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.EAInterfaceModuleStateData, Assembly-CSharp",
+"ID":"2DModSta-dd713fc1-a217-4c0c-a89d-e97c3af00de2",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"RobotRight","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},
+"ToolName":"RobotRight",
+"dataVersion":16
+}

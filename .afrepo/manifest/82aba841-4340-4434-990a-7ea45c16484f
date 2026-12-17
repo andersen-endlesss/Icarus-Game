@@ -1,0 +1,29 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"82aba841-4340-4434-990a-7ea45c16484f",
+"Name":"PackedFiles_Adventure_Assets_Tiles_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/Tiles/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"51449f2a-47cb-4ae6-b58b-a85ae1c5295a","FileName":"SM_Bld_SpaceShip_Wall_01.png","FileSize":68404,"Type":4,"DateTime":"2025-08-04T05:23:01.5027328Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"a980444f-6b12-4429-90c8-6008a13140e2","FileName":"SM_Bld_SpaceShip_Wall_03.png","FileSize":199741,"Type":4,"DateTime":"2025-08-04T05:23:01.505748Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"398c8f4e-2ca1-485e-9e7b-4d1028e41de6","FileName":"SM_Bld_SpaceShip_Wall_04.png","FileSize":94075,"Type":4,"DateTime":"2025-08-04T05:23:01.5073212Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"16859a35-d8d2-4f85-957a-418dc01b9a48","FileName":"SM_Bld_SpaceShip_Wall_05.png","FileSize":95185,"Type":4,"DateTime":"2025-08-04T05:23:01.5099368Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"219ed4aa-8505-42a4-83d3-000a52f52ba2","FileName":"SM_Bld_SpaceShip_Wall_Set2_Corner_E_01.png","FileSize":78689,"Type":4,"DateTime":"2025-08-04T05:23:01.5120167Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"d62cf33f-0d68-40cc-95a9-e4366fd66a63","FileName":"SM_Bld_SpaceShip_Wall_Set2_Corner_E_02.png","FileSize":72757,"Type":4,"DateTime":"2025-08-04T05:23:01.5135467Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"0b04fbd3-2956-49ec-b5f0-37d757b22890","FileName":"SM_Bld_SpaceShip_Wall_Set2_Corner_N_01.png","FileSize":78351,"Type":4,"DateTime":"2025-08-04T05:23:01.5160226Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"0a2bd654-18be-4a76-94be-5b28fba3da2f","FileName":"SM_Bld_SpaceShip_Wall_Set2_Corner_N_02.png","FileSize":72134,"Type":4,"DateTime":"2025-08-04T05:23:01.5181705Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"24c3708c-43ae-4796-83d2-508237054e3e","FileName":"SM_Bld_SpaceShip_Wall_Set2_Corner_S_01.png","FileSize":81106,"Type":4,"DateTime":"2025-08-04T05:23:01.5198071Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"854d88e6-2251-438f-a8d7-4915f75a823e","FileName":"SM_Bld_SpaceShip_Wall_Set2_Corner_S_02.png","FileSize":76094,"Type":4,"DateTime":"2025-08-04T05:23:01.5218352Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"d40fa1d0-b89f-49db-ba7a-c378df89900c","FileName":"SM_Bld_SpaceShip_Wall_Set2_Corner_W_01.png","FileSize":82462,"Type":4,"DateTime":"2025-08-04T05:23:01.5240096Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"1eb8c741-c965-4ed2-8f32-77bb277c1036","FileName":"SM_Bld_SpaceShip_Wall_Set2_Corner_W_02.png","FileSize":74554,"Type":4,"DateTime":"2025-08-04T05:23:01.5261586Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"d97ad8f6-df6c-4ba6-b6c3-853ab2b4db52","FileName":"SM_Bld_SpaceShip_Wall_Set2_EN_01.png","FileSize":74366,"Type":4,"DateTime":"2025-08-04T05:23:01.5282306Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"02549a9a-b90d-4a38-918a-478fecdf9e61","FileName":"SM_Bld_SpaceShip_Wall_Set2_ES_01.png","FileSize":77514,"Type":4,"DateTime":"2025-08-04T05:23:01.5302238Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"820a9f44-8065-4117-9332-5eff7c814d2c","FileName":"SM_Bld_SpaceShip_Wall_Set2_WN_01.png","FileSize":76174,"Type":4,"DateTime":"2025-08-04T05:23:01.5322498Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"26f02d94-a39b-45ab-a487-5262d60ab900","FileName":"SM_Bld_SpaceShip_Wall_Set2_WS_01.png","FileSize":81053,"Type":4,"DateTime":"2025-08-04T05:23:01.53425Z"}
+]}
+}

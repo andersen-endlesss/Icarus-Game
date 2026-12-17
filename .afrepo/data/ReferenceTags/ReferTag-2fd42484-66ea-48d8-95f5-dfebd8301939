@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.ReferenceTagData, Assembly-CSharp",
+"ID":"ReferTag-2fd42484-66ea-48d8-95f5-dfebd8301939",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(R) 2D Items FIreWall","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjReferenceTagTypeComponentData":{"Type":7,"TagReferenceType":6,"isActive":false}},
+"ToolName":"(R) 2D Items FIreWall",
+"dataVersion":16
+}

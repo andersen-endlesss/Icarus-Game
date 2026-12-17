@@ -1,0 +1,7 @@
+{
+"$type":"CharacterImageTypeDefinitionData, Assembly-CSharp",
+"ID":"00000000-CharImgT-00000000-0000-0000-0000-000000000000",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Portrait","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},
+"ToolName":"Portrait",
+"dataVersion":16
+}

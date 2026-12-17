@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.StateData, Assembly-CSharp",
+"ID":"---State-9b6cf9f6-4bb2-4b12-abf7-e2d42a14e67b",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"OpenUnwalkable","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},
+"ToolName":"OpenUnwalkable",
+"dataVersion":16
+}

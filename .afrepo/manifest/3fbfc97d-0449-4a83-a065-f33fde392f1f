@@ -1,0 +1,12 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"3fbfc97d-0449-4a83-a065-f33fde392f1f",
+"Name":"AdventureData.zip",
+"PlayfabID":"396a1483-105f-449c-83cf-36f2bfd0c9ad",
+"LocalPath":"AdventureData/AdventureData.json",
+"LastChangedTime":"2026-03-18T21:35:30.837Z",
+"Type":"AdventureData",
+"URL":"https://pfcatalogcontent2.blob.core.windows.net/pf-title-db4f2c0f7455c5d5-51498/396a1483-105f-449c-83cf-36f2bfd0c9ad/AdventureData.zip?skoid=2c19f5fe-43bf-468e-b33c-efd2ba4ac075&sktid=975f013f-7f24-47e8-a7d3-abc4752bf346&skt=2026-03-18T19%3A37%3A38Z&ske=2026-03-20T20%3A14%3A38Z&sks=b&skv=2025-11-05&sv=2025-11-05&st=2026-03-18T21%3A20%3A32Z&se=2026-03-19T03%3A35%3A32Z&sr=b&sp=c&sig=pelaMsFZvo2hZU7xCtJSqh1GkFBoSBssu7hmRN6rX7Y%3D",
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[]}
+}

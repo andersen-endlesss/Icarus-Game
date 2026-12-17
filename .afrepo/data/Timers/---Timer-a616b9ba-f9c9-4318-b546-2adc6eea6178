@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.TimerData, Assembly-CSharp",
+"ID":"---Timer-a616b9ba-f9c9-4318-b546-2adc6eea6178",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"TimerScreenLock","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTimerComponentData":{"TickInvervalMilliseconds":1000,"HasEndTick":false,"EndTick":0,"isActive":false}},
+"ToolName":"TimerScreenLock",
+"dataVersion":16
+}

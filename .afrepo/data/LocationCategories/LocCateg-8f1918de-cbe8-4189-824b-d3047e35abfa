@@ -1,0 +1,9 @@
+{
+"$type":"EndlessAdv.AuthDatas.LocationCategoryData, Assembly-CSharp",
+"ID":"LocCateg-8f1918de-cbe8-4189-824b-d3047e35abfa",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Icarus Experiment","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},
+"ToolName":"Icarus Experiment",
+"dataVersion":16,
+"TilesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},
+"PropsIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":["-IsoProp-adc863dc-9a2b-4cab-a8b2-6d8b225ea89c","-IsoProp-e2970faa-ca97-46ab-b331-aebcb4274e3b","-IsoProp-0e37a74c-3ef7-4c3a-b35a-fe20444995ca","-IsoProp-eda99fea-416a-46dd-99f3-92511d19c3e2"]}
+}

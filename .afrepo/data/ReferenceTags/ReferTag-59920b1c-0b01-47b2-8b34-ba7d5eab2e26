@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.ReferenceTagData, Assembly-CSharp",
+"ID":"ReferTag-59920b1c-0b01-47b2-8b34-ba7d5eab2e26",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(R) 2DEventInventary","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjReferenceTagTypeComponentData":{"Type":2,"TagReferenceType":6,"isActive":false}},
+"ToolName":"(R) 2DEventInventary",
+"dataVersion":16
+}

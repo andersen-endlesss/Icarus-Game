@@ -1,0 +1,22 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"50a02741-3eda-4a5c-8579-ecaa1d4a1b0f",
+"Name":"PackedFiles_Adventure_Assets_Robot_vs_Alien_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/Robot vs Alien/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"373c51b7-358c-4c65-8c78-5197c9e08093","FileName":"SK_Chr_BR_War_Robot_02_Weapon2.png","FileSize":605957,"Type":4,"DateTime":"2026-03-05T21:35:58.4844088Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"87272f50-0d39-4efe-8b6d-4df25f6f8f01","FileName":"SK_Chr_BR_War_Robot_02_Weapon1.png","FileSize":594658,"Type":4,"DateTime":"2026-03-05T21:35:58.4891051Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"49e86b44-253a-43fb-8056-54c8535b991f","FileName":"SK_Chr_BR_War_Robot_02_Weapon4.png","FileSize":590362,"Type":4,"DateTime":"2026-03-05T21:35:58.4946875Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"3d68a6cd-1921-498b-ba27-671f773fa044","FileName":"SK_Chr_BR_War_Robot_02_Weapon3.png","FileSize":691930,"Type":4,"DateTime":"2026-03-05T21:35:58.5004342Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"52b875ca-5042-4eb2-9ede-21e4f532e32b","FileName":"SK_Chr_BR_BigAlien_Talking_Wounded_Shot4.png","FileSize":444220,"Type":4,"DateTime":"2026-03-05T21:35:58.5083721Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"0e6cbbfe-c4d7-485c-a144-e29bc1425979","FileName":"SK_Chr_BR_BigAlien_Talking_Wounded_Shot3.png","FileSize":557503,"Type":4,"DateTime":"2026-03-05T21:35:58.5149138Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"c99a87a6-ee42-46c3-914c-8f10a4b8db82","FileName":"SK_Chr_BR_BigAlien_Talking_Wounded_Shot2.png","FileSize":662619,"Type":4,"DateTime":"2026-03-05T21:35:58.520489Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"474c2e7a-be78-4d77-b25f-6b5dfc39b1e5","FileName":"SK_Chr_BR_BigAlien_Talking_Wounded_Shot1.png","FileSize":696867,"Type":4,"DateTime":"2026-03-05T21:35:58.5269152Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"77c91a8e-d08d-4558-b37c-570142c5efa2","FileName":"SK_Chr_BR_BigAlien_Angry.png","FileSize":715150,"Type":4,"DateTime":"2026-03-05T21:35:58.532987Z"}
+]}
+}

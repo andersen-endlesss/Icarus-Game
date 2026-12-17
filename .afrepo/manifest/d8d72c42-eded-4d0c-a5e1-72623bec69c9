@@ -1,0 +1,15 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"d8d72c42-eded-4d0c-a5e1-72623bec69c9",
+"Name":"PackedFiles_Adventure_Assets_Sounds__2__.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/Sounds (2)/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"958158b8-3685-4d41-8d87-0a6a5e977ac9","FileName":"FirstClick.wav","FileSize":927446,"Type":6,"DateTime":"2026-03-12T18:13:43.2482765Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"77ac385e-be53-460b-9249-5ca29221a777","FileName":"Intro.mp3","FileSize":7972015,"Type":6,"DateTime":"2026-03-12T18:13:43.2607114Z"}
+]}
+}

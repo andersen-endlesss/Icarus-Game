@@ -1,0 +1,14 @@
+{
+"$type":"EndlessAdv.AuthDatas.ArrayTagData, Assembly-CSharp",
+"ElementData":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.TagData, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-0ce908a9-b9a7-4e98-9919-d0c5f26aebdf","componentDatas":{"EAOBJNameComponentData":{"objName":"M1","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false}},"ToolName":"M1","dataVersion":3},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-d94cc2d7-c487-489f-82b8-f8aa2fef8350","componentDatas":{"EAOBJNameComponentData":{"objName":"M2","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false}},"ToolName":"M2","dataVersion":3},
+{"$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp","ID":"ValueTag-31291e02-73fb-40aa-bc7d-4e742be88e59","componentDatas":{"EAOBJNameComponentData":{"objName":"M3","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false}},"ToolName":"M3","dataVersion":3}
+]},
+"HasFixedSize":false,
+"FixedSize":1,
+"ID":"ArrayTag-50db7f57-7ee4-47e9-b51b-0489048957d3",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"(L)(Flags)MonitorsClickOption","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false}},
+"ToolName":"(L)(Flags)MonitorsClickOption",
+"dataVersion":16
+}

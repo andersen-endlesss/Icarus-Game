@@ -1,0 +1,12 @@
+{
+"$type":"EndlessAdv.AuthDatas.ExploreSceneEventData, Assembly-CSharp",
+"ParentSceneID":"---Scene-43159255-6335-4e5f-852e-fdca77424d96",
+"ParentGroupID":null,
+"NodePlacementParents":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":["---Scene-43159255-6335-4e5f-852e-fdca77424d96"]},
+"NodePlacements":{"$type":"System.Collections.Generic.List`1[[SerializableVector2, Assembly-CSharp]], mscorlib","$values":[{"$type":"SerializableVector2, Assembly-CSharp","x":760.0,"y":-470.0}]},
+"TextLogic":{"$type":"System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[EndlessAdv.AuthDatas.TextLogicData, Assembly-CSharp]], mscorlib"},
+"ID":"ExpEvent-6f6e929a-850d-4f16-bf5b-bb7830988650",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Explore Event","isActive":false},"EAOBJStartLogicComponentData":{"LogicList":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.ActionData, Assembly-CSharp]], mscorlib","$values":[]},"isActive":false},"EAOBJPersistentInterfaceAsignerComponentData":{"persistentUIID":null,"isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAOBJInitialTagsComponentData":{"initialTagsDatas":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.StartingTagData, Assembly-CSharp]], mscorlib","$values":[]},"isActive":false},"EAOBJWeightedSettingComponentData":{"data":{"$type":"EndlessAdv.AuthDatas.WeightedNavigationData, Assembly-CSharp","Enabled":false,"Label":"","LabelID":"","Category":"","Prerequisites":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.ConditionStatement, Assembly-CSharp]], mscorlib","$values":[]},"Logic":{"$type":"System.Collections.Generic.List`1[[EndlessAdv.AuthDatas.ActionData, Assembly-CSharp]], mscorlib","$values":[]},"DebuggingEnabled":false,"OnlyTriggerOnce":false,"ID":"-14b232ff-dab7-49d1-8766-866ccbef5691","componentDatas":{"EAOBJNameComponentData":{"objName":null,"isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},"ToolName":"","dataVersion":2},"isActive":false}},
+"ToolName":"Explore Event",
+"dataVersion":16
+}

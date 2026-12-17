@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.TimerData, Assembly-CSharp",
+"ID":"---Timer-97c4c3af-bb52-4b57-83c3-49066c6d7323",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"EndingTimer","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTimerComponentData":{"TickInvervalMilliseconds":50,"HasEndTick":false,"EndTick":0,"isActive":false}},
+"ToolName":"EndingTimer",
+"dataVersion":16
+}

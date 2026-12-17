@@ -1,0 +1,11 @@
+{
+"$type":"EndlessAdv.AuthDatas.ContentPackNodeData, Assembly-CSharp",
+"ParentGroupID":null,
+"NodePlacementParents":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},
+"NodePlacements":{"$type":"System.Collections.Generic.List`1[[SerializableVector2, Assembly-CSharp]], mscorlib","$values":[]},
+"TextLogic":{"$type":"System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[EndlessAdv.AuthDatas.TextLogicData, Assembly-CSharp]], mscorlib"},
+"ID":"CtPkNode-c519b726-432a-433d-be84-e96c61cd35cc",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Sci-Fi Polygon Content Pack","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAOBJContentPackItemComponentData":{"contentPackId":"4b113bda-5029-40b2-8a55-efb214ab707a","isActive":false}},
+"ToolName":"Sci-Fi Polygon Content Pack",
+"dataVersion":16
+}

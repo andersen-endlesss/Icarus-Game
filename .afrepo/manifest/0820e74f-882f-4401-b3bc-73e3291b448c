@@ -1,0 +1,27 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"0820e74f-882f-4401-b3bc-73e3291b448c",
+"Name":"PackedFiles_Adventure_Assets_Props_Lights_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/Props/Lights/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"2e05682a-554d-43ba-852e-01e31a578da6","FileName":"SM_Prop_Light_Panel_01.png","FileSize":125968,"Type":4,"DateTime":"2025-08-02T01:14:19.0345109Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"1679d3a5-bcbe-450e-a5f6-f10822f3f2a0","FileName":"SM_Prop_Light_Panel_02.png","FileSize":127979,"Type":4,"DateTime":"2025-08-02T01:14:19.0370247Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"0ef402ae-565a-4b6b-b1e0-cbc4c8b17b72","FileName":"SM_Prop_Light_Panel_03.png","FileSize":124287,"Type":4,"DateTime":"2025-08-02T01:14:19.0406269Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"7eb01263-1f1e-476e-ba6b-cae768fbbd46","FileName":"SM_Prop_Light_Panel_04.png","FileSize":124174,"Type":4,"DateTime":"2025-08-02T01:14:19.0428151Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"c9f2b844-a092-431f-89b6-8cf6cf3fe19d","FileName":"SM_Prop_Light_Panel_05.png","FileSize":126892,"Type":4,"DateTime":"2025-08-02T01:14:19.0457805Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"95896995-049d-4855-a9b2-2bd8c24e5505","FileName":"SM_Prop_Light_Small_01.png","FileSize":113203,"Type":4,"DateTime":"2025-08-02T01:14:19.0477972Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"6bd321ae-fa03-48f0-bf70-0f83c7b6dea6","FileName":"SM_Prop_Light_Small_02.png","FileSize":113105,"Type":4,"DateTime":"2025-08-02T01:14:19.0498043Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"782af1d0-bef7-4258-940c-6d26b2b47254","FileName":"SM_Prop_Light_Small_03.png","FileSize":114399,"Type":4,"DateTime":"2025-08-02T01:14:19.0516622Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"ba6dd132-2e87-4fdf-acc9-fa5c4763bebf","FileName":"SM_Prop_Light_Small_04.png","FileSize":120011,"Type":4,"DateTime":"2025-08-02T01:14:19.0535957Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"4cd7e5d4-21c6-45cd-8130-e6de15f69b0f","FileName":"SM_Prop_Light_Small_05.png","FileSize":114871,"Type":4,"DateTime":"2025-08-02T01:14:19.0551224Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"bc52ec42-a061-4136-9cd5-52dd5a388f26","FileName":"SM_Prop_Light_Small_06.png","FileSize":119015,"Type":4,"DateTime":"2025-08-02T01:14:19.0579386Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"a1073cfd-e8fb-4376-81d1-b844e2329642","FileName":"SM_Prop_Light_Small_07.png","FileSize":113612,"Type":4,"DateTime":"2025-08-02T01:14:19.0597169Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"d746430e-14ae-4ed0-85d3-ee12440edb74","FileName":"SM_Prop_Light_Small_08.png","FileSize":114080,"Type":4,"DateTime":"2025-08-02T01:14:19.0617232Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"1939580f-2edd-4679-ac68-f80599f10a8a","FileName":"SM_Prop_Light_Small_09.png","FileSize":113897,"Type":4,"DateTime":"2025-08-02T01:14:19.0652985Z"}
+]}
+}

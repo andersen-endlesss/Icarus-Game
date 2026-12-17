@@ -1,0 +1,29 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"490a55ca-fdb0-4ea0-b36e-2f9c82ae8796",
+"Name":"PackedFiles_Adventure_Assets_new_btn_.zip",
+"PlayfabID":null,
+"LocalPath":"Adventure Assets/new btn/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"fe1a7097-ea89-46cb-9002-55bdbe493254","FileName":"clear_click.png","FileSize":8439,"Type":4,"DateTime":"2026-03-11T19:22:18.149762Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"8e6d78f0-f7d3-4bfa-a86c-0f70f9ddf051","FileName":"enter_hover.png","FileSize":5798,"Type":4,"DateTime":"2026-03-11T19:22:18.1639301Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"3ec55a34-addd-464c-b410-66a59d03d105","FileName":"enter_default.png","FileSize":2395,"Type":4,"DateTime":"2026-03-11T19:22:18.1737947Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"54b6ef02-2803-4042-8c76-47e389d165e3","FileName":"enter_click.png","FileSize":8221,"Type":4,"DateTime":"2026-03-11T19:22:18.1909702Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"b17f37e9-3526-43e7-983e-e98c3f289aa3","FileName":"delete_hover__1_.png","FileSize":5730,"Type":4,"DateTime":"2026-03-11T19:22:18.2010094Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"08bec36c-aae6-430b-889b-473e0336b2da","FileName":"delete_default__1_.png","FileSize":2308,"Type":4,"DateTime":"2026-03-11T19:22:18.2106974Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"3f85aee7-8170-47ff-9b66-42f89b200db5","FileName":"delete_click__1_.png","FileSize":8120,"Type":4,"DateTime":"2026-03-11T19:22:18.2204997Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"9555894f-f9e2-4e55-8a92-ba60f611e6b2","FileName":"clear_hover.png","FileSize":6024,"Type":4,"DateTime":"2026-03-11T19:22:18.2292722Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"45268af4-34e9-46cd-8de3-a1ddef3f78f4","FileName":"clear_default.png","FileSize":2565,"Type":4,"DateTime":"2026-03-11T19:22:18.2397802Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"a00ed00c-7174-49ea-9c2b-5662e5e4aa50","FileName":"UIMinigame_alien-line.png","FileSize":115,"Type":4,"DateTime":"2026-03-13T16:03:25.7396545Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"fa900dff-92e4-4e3f-99ac-ad56bad41177","FileName":"access_denied_01.png","FileSize":731510,"Type":4,"DateTime":"2026-03-13T18:51:05.3043486Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"bf8dcef0-8ea0-4323-99c1-eef5e4fd2e9e","FileName":"SK_Chr_BR_BigAlien_Surprised.png","FileSize":869537,"Type":4,"DateTime":"2026-03-17T21:12:32.6798124Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"f6611339-34b1-43b0-b79a-75a3ca577129","FileName":"SK_Chr_BR_War_Robot_02_Weapon2__1_.png","FileSize":605957,"Type":4,"DateTime":"2026-03-17T21:12:32.6947397Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"3303c8b0-b495-4695-a4be-bc4a0a1b5f57","FileName":"button_exit_hover.png","FileSize":14997,"Type":4,"DateTime":"2026-03-17T22:28:45.455818Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"478504df-a308-4f7a-b7ba-de88945815ea","FileName":"button_exit_default.png","FileSize":12099,"Type":4,"DateTime":"2026-03-17T22:28:45.4585873Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"2cece486-a74d-49c8-8603-a258079d77f1","FileName":"button_exit_click.png","FileSize":25345,"Type":4,"DateTime":"2026-03-17T22:28:45.4606544Z"}
+]}
+}

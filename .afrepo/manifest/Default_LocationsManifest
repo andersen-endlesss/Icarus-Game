@@ -1,0 +1,18 @@
+{
+"$type":"NewContentManager+ManifestEntry, Assembly-CSharp",
+"ID":"Default_LocationsManifest",
+"Name":"PackedFiles_EndlessAdv.AuthDatas.LocationData_.zip",
+"PlayfabID":null,
+"LocalPath":"EndlessAdv.AuthDatas.LocationData/",
+"LastChangedTime":"2026-03-18T20:13:21.131Z",
+"Type":"PackedItems",
+"URL":null,
+"FileSize":0,
+"SubItems":{"$type":"System.Collections.Generic.List`1[[NewContentManager+SubManifestEntry, Assembly-CSharp]], mscorlib","$values":[
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"4022f559-7b5f-4f70-b637-046df0651589","FileName":"Location-ad699d5c-ba25-41ba-9369-c6ade80a08f9.json","FileSize":0,"Type":8,"DateTime":"2026-03-10T20:03:44.8855229Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"e02b4f47-e7bb-4ce4-bdd0-c4c19b2a7635","FileName":"Location-b079a2c0-2627-4f80-a0a5-363de0774364.json","FileSize":0,"Type":8,"DateTime":"2026-03-12T15:29:12.6343514Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"b56c2b9c-b5aa-4f40-8d4f-f26606a04635","FileName":"Location-b4e1d1b5-cd14-4c16-9b4e-8120dd156fb6.json","FileSize":0,"Type":8,"DateTime":"2026-03-17T22:15:13.1502906Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"35d97994-8305-451a-8b35-b2103333be6d","FileName":"Location-aa0b8ddf-3ca0-4319-8e65-9bc57f669b77.json","FileSize":0,"Type":8,"DateTime":"2025-08-25T16:42:02.4956952Z"},
+{"$type":"NewContentManager+SubManifestEntry, Assembly-CSharp","ID":"f0d24cce-4423-4bd5-bd8f-928bb44123f0","FileName":"Location-aa77e437-be10-4178-93bf-17b9a7fcaf15.json","FileSize":0,"Type":8,"DateTime":"2026-03-13T02:30:20.0029373Z"}
+]}
+}

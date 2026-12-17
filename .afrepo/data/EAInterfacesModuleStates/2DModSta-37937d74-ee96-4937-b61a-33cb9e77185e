@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.EAInterfaceModuleStateData, Assembly-CSharp",
+"ID":"2DModSta-37937d74-ee96-4937-b61a-33cb9e77185e",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"8","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},
+"ToolName":"8",
+"dataVersion":16
+}

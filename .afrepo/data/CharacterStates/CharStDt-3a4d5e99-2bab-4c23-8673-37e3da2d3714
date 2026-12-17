@@ -1,0 +1,7 @@
+{
+"$type":"EndlessAdv.AuthDatas.CharacterStateData, Assembly-CSharp",
+"ID":"CharStDt-3a4d5e99-2bab-4c23-8673-37e3da2d3714",
+"componentDatas":{"EAOBJNameComponentData":{"objName":"UniformCapt","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false}},
+"ToolName":"UniformCapt",
+"dataVersion":16
+}
